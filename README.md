@@ -44,11 +44,11 @@ Insurance Prediction/
 ├── api.py                      # Main FastAPI application
 ├── model/
 │   ├── predict.py              # Model loading and prediction logic
-│   └── <model_file>.pkl        # Trained machine learning model (required, not included)
+│   └── model_api.pkl        # Trained machine learning model (required, not included)
 ├── schema/
 │   ├── user_input_validation.py    # User input validation schema
 │   └── prediction_validation.py    # Prediction output schema
-├── frontend/                   #Frontend application for user interaction
+├── frontend.py                   #Frontend application for user interaction
 └── README.md                   # Project documentation
 ```
 
